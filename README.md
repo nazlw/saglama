@@ -1,6 +1,6 @@
 # SAĞLAMA
 
-Matematik cevaplarını (yapay zekâ ya da öğrenci) sembolik hesaplamayla doğrulayan küçük araç.
+Matematik sorularının cevaplarını sembolik hesaplamayla doğrulayan küçük bir araç.
 Sembolik Hesaplama dersi projesi.
 
 ## Kurulum ve çalıştırma
